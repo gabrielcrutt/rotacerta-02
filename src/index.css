@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 400px;
+  margin: auto;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  background: #f1f1f1;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+}
+
+.profile-info {
+  flex: 1;
+  padding-left: 10px;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  background: gray;
+  border-radius: 50%;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+}
+
+.buttons button {
+  background: #f1f1f1;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  flex: 1;
+  margin: 0 5px;
+}
+
+.promo {
+  background: #f9f9f9;
+  padding: 10px;
+}
+
+.security-check {
+  padding: 10px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #ddd;
+  border-radius: 3px;
+  margin: 5px 0;
+}
+
+.progress {
+  height: 100%;
+  background: blue;
+  border-radius: 3px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  cursor: pointer;
+}
